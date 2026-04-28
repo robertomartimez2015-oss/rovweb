@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RovStudios - Descargas</title>
+ <link rel="icon" type="image/png" href="icono.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-6ZztF1z4dWI1hkoGvI2FRX3P2TGf4R71YOLb6N1tEIXvfV8sEd+zS2xkbzMxw4fMmnvc1egY6uOlUbp/PuMflA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!--[if lt IE 9]>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/respond.js/1.4.2/respond.min.js"></script>
+  <![endif]-->
+   <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { 'outfit': ['Outfit', 'sans-serif'] },
+          colors: {
+            'dark': '#0a0a0f',
+            'dark-card': '#12121a',
+            'dark-hover': '#1a1a25',
+            'accent': '#6366f1',
+            'accent-glow': '#818cf8',
+            'secondary': '#ec4899',
+            'tertiary': '#14b8a6',
+          },
+          animation: {
+            'glow': 'glow 2s ease-in-out infinite alternate',
+          },
+          keyframes: {
+            glow: {
+              '0%': { boxShadow: '0 0 20px rgba(99, 102, 241, 0.3)' },
+              '100%': { boxShadow: '0 0 40px rgba(99, 102, 241, 0.6)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Outfit', sans-serif; }
+    html { scroll-behavior: smooth; }
+    .glass { background: rgba(18, 18, 26, 0.7); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.08); }
+    .gradient-text { background: linear-gradient(135deg, #6366f1, #ec4899, #14b8a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .gradient-border { position: relative; background: linear-gradient(#12121a, #12121a) padding-box, linear-gradient(135deg, #6366f1, #ec4899, #14b8a6) border-box; border: 2px solid transparent; }
+    .card-hover { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+    .card-hover:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 25px 50px -12px rgba(99, 102, 241, 0.25); }
+    .bg-pattern { background-image: radial-gradient(circle at 20% 80%, rgba(99, 102, 241, 0.15) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(236, 72, 153, 0.15) 0%, transparent 50%), radial-gradient(circle at 40% 40%, rgba(20, 184, 166, 0.1) 0%, transparent 40%); }
+    /* Prevenir overflow y asegurar visibilidad */
+    .content-wrapper { max-width: 100%; overflow-x: hidden; }
+    main { overflow-x: hidden; }
+    .grid { max-width: 100%; }
+    /* Limitar ancho de las cards */
+    .grid a { max-width: 100%; word-wrap: break-word; }
+    
+    /* Legacy browser fallback styles */
+    @supports not (backdrop-filter: blur(20px)) {
+      .glass { background-color: #12121a; }
+    }
+    @supports not (background-clip: text) {
+      .gradient-text { color: #818cf8; }
+    }
+    .card-hover-fallback { transition: background-color 0.3s ease; }
+    .card-hover-fallback:hover { background-color: #1a1a25; }
+  </style>
+</head>
+  <body class="bg-dark text-white antialiased min-h-screen bg-pattern overflow-x-hidden">
+    <div class="min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="glass sticky top-0 z-50 border-b border-white/5">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+          <a href="index.html" class="group flex items-center gap-3 text-xl font-bold">
+            <img src="icono.png" alt="RovStudios Logo" class="h-12 w-12 rounded-2xl shadow-lg shadow-accent/30 group-hover:animate-glow transition-all" />
+            <span class="gradient-text">RovStudios</span>
+          </a>
+        <nav class="hidden items-center gap-2 md:flex">
+          <a href="index.html" class="rounded-xl px-4 py-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all">🏠 Inicio</a>
+          <a href="descargas.html" class="rounded-xl bg-accent/20 px-4 py-2 text-accent-glow font-semibold border border-accent/30">📥 Descargas</a>
+          <a href="servidores.html" class="rounded-xl px-4 py-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all">🖥️ Servidores</a>
+          <a href="guias.html" class="rounded-xl px-4 py-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all">📚 Guías</a>
+          <a href="contacto.html" class="rounded-xl px-4 py-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all">💬 Contacto</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="https://youtube.com" target="_blank" class="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300 hover:border-red-500 hover:text-red-400 hover:bg-red-500/10 transition-all">
+            <i class="fab fa-youtube mr-2"></i>YouTube
+          </a>
+          <a href="https://discord.com" target="_blank" class="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300 hover:border-indigo-500 hover:text-indigo-400 hover:bg-indigo-500/10 transition-all">
+            <i class="fab fa-discord"></i>discord
+          </a>
+        </div>
+      </div>
+    </header>
+
+      <main class="flex-1 mx-auto w-full max-w-7xl px-5 py-10 content-wrapper">
+        <!-- HERO -->
+        <div class="gradient-border rounded-[2rem] bg-dark-card p-6 md:p-10 mb-12 shadow-2xl max-w-full">
+          <div class="flex items-center gap-3 mb-4">
+            <i class="fas fa-download text-3xl gradient-text"></i>
+            <span class="inline-block rounded-full bg-accent/20 border border-accent/30 px-4 py-2 text-sm font-semibold text-accent-glow">📥 DESCARGAS</span>
+          </div>
+          <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">🎮 Descarga Juegos, <span class="gradient-text">Programas y Sistemas</span></h1>
+          <p class="text-slate-400 text-lg max-w-3xl">Accede a los mejores títulos, aplicaciones y herramientas con enlaces directos seguros. Todo organizado y fácil de encontrar.</p>
+        </div>
+
+        <!-- NAVEGACIÓN RÁPIDA -->
+        <div class="bg-dark-card rounded-2xl p-6 mb-10 border border-white/5">
+          <h2 class="text-lg font-semibold text-white mb-4">📋 Navegación Rápida</h2>
+          <div class="flex flex-wrap gap-3">
+            <a href="#juegos" class="px-4 py-2 bg-accent/20 text-accent-glow rounded-lg hover:bg-accent/30 transition-all text-sm font-medium border border-accent/20">🎮 Juegos</a>
+            <a href="#programas" class="px-4 py-2 bg-secondary/20 text-pink-400 rounded-lg hover:bg-secondary/30 transition-all text-sm font-medium border border-secondary/20">⚙️ Programas</a>
+            <a href="#sistemas" class="px-4 py-2 bg-tertiary/20 text-teal-400 rounded-lg hover:bg-tertiary/30 transition-all text-sm font-medium border border-tertiary/20">💾 Sistemas</a>
+            <a href="#emuladores" class="px-4 py-2 bg-orange-500/20 text-orange-400 rounded-lg hover:bg-orange-500/30 transition-all text-sm font-medium border border-orange-500/20">🕹️ Emuladores</a>
+          </div>
+        </div>
+
+        <!-- JUEGOS SECTION -->
+        <section id="juegos" class="mb-16">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="h-1 w-12 bg-gradient-to-r from-accent to-secondary rounded"></div>
+            <h2 class="text-3xl font-bold text-white">🎮 Juegos Populares</h2>
+          </div>
+          <p class="text-slate-400 mb-6">Los mejores títulos de gaming disponibles para descargar directamente desde fuentes oficiales.</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            <a href="https://minecraft.net/en-us/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Juego de construcción y supervivencia sandbox. Crea tu propio mundo y explora sin límites."><i class="fas fa-cube mr-2 text-accent-glow"></i>Minecraft<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Construcción y supervivencia</span></a>
+            <a href="https://playvalorant.com/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="FPS táctico de 5v5 con agentes únicos. Competitivo y gratuito."><i class="fas fa-crosshairs mr-2 text-secondary"></i>Valorant<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">FPS táctico 5v5</span></a>
+            <a href="https://www.epicgames.com/fortnite/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Battle royale gratuito con construcción y eventos live."><i class="fas fa-fort-awesome mr-2 text-tertiary"></i>Fortnite<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Battle royale con construcción</span></a>
+            <a href="https://www.steampowered.com/app/252490/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="RPG de mundo abierto basado en los libros de Andrzej Sapkowski."><i class="fas fa-dragon mr-2 text-accent-glow"></i>Witcher 3<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">RPG de mundo abierto</span></a>
+            <a href="https://www.steampowered.com/app/1145360/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Action RPG de mundo abierto con combate desafiante."><i class="fas fa-ring mr-2 text-secondary"></i>Elden Ring<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Action RPG souls-like</span></a>
+            <a href="https://www.steampowered.com/app/570/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="MOBA gratuito de Valve. 120+ héroes y competitivo profesional."><i class="fas fa-chess mr-2 text-tertiary"></i>Dota 2<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">MOBA competitivo</span></a>
+            <a href="https://www.steampowered.com/app/730/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="FPS táctico de Counter-Strike. Competitivo y esports."><i class="fas fa-crosshairs mr-2 text-accent-glow"></i>CS2<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">FPS táctico</span></a>
+            <a href="https://www.steampowered.com/app/570690/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Battle royale hero shooter. Leyendas únicas y acción rápida."><i class="fas fa-running mr-2 text-secondary"></i>Apex Legends<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Battle royale hero shooter</span></a>
+            <a href="https://www.steampowered.com/app/1391110/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Roguelike de acción mitológico. Combates intensos y narrativa."><i class="fas fa-fire mr-2 text-tertiary"></i>Hades<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Roguelike de acción</span></a>
+            <a href="https://www.steampowered.com/app/1145040/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Simulador de granja sandbox. Relajante y creativo."><i class="fas fa-seedling mr-2 text-accent-glow"></i>Stardew Valley<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Simulador de granja</span></a>
+            <a href="https://www.steampowered.com/app/105600/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Sandbox de aventura 2D. Construye, explora y sobrevive."><i class="fas fa-palette mr-2 text-secondary"></i>Terraria<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Sandbox de aventura 2D</span></a>
+            <a href="https://www.steampowered.com/app/391220/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Platformer desafiante sobre escalar una montaña."><i class="fas fa-mountain mr-2 text-tertiary"></i>Celeste<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Platformer desafiante</span></a>
+          </div>
+        </section>
+
+        <!-- PROGRAMAS SECTION -->
+        <section id="programas" class="mb-16">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="h-1 w-12 bg-gradient-to-r from-secondary to-tertiary rounded"></div>
+            <h2 class="text-3xl font-bold text-white">⚙️ Programas Esenciales</h2>
+          </div>
+          <p class="text-slate-400 mb-6">Software esencial para gaming, productividad y entretenimiento.</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            <a href="https://discord.com/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Plataforma de comunicación para gamers. Voz, video y chat en comunidad."><i class="fab fa-discord mr-2 text-indigo-400"></i>Discord<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Comunicación para gamers</span></a>
+            <a href="https://obsproject.com/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Software gratuito de grabación y streaming de video profesional."><i class="fas fa-video mr-2 text-accent-glow"></i>OBS Studio<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Streaming y grabación</span></a>
+            <a href="https://afterburner.msi.com/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Utilidad de overclock y monitorización de GPU líder en la industria."><i class="fas fa-microchip mr-2 text-secondary"></i>MSI Afterburner<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Overclock de GPU</span></a>
+            <a href="https://www.videolan.org/vlc/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Reproductor multimedia universal. Soporta casi todos los formatos."><i class="fas fa-play mr-2 text-tertiary"></i>VLC Media<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Reproductor universal</span></a>
+            <a href="https://www.google.com/chrome/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Navegador web rápido y seguro de Google. Sincronización en la nube."><i class="fab fa-chrome mr-2 text-accent-glow"></i>Chrome<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Navegador web</span></a>
+            <a href="https://www.mozilla.org/firefox/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Navegador open source centrado en privacidad y velocidad."><i class="fab fa-firefox mr-2 text-secondary"></i>Firefox<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Navegador privado</span></a>
+            <a href="https://steampowered.com/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Plataforma de distribución de juegos de Valve. La más popular."><i class="fab fa-steam mr-2 text-tertiary"></i>Steam<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Plataforma de juegos</span></a>
+            <a href="https://www.epicgames.com/store/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Tienda de juegos de Epic Games. Juegos gratuitos semanales."><i class="fas fa-ghost mr-2 text-accent-glow"></i>Epic Games<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Tienda de juegos</span></a>
+            <a href="https://www.rarlab.com/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Compresor de archivos comercial. Soporta RAR, ZIP, 7z y más."><i class="fas fa-file-archive mr-2 text-secondary"></i>WinRAR<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Compresor de archivos</span></a>
+            <a href="https://www.7-zip.org/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Compresor de archivos gratuito y de código abierto."><i class="fas fa-file-archive mr-2 text-tertiary"></i>7-Zip<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Compresor gratuito</span></a>
+            <a href="https://notepad-plus-plus.org/downloads/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Editor de texto avanzado para programadores. Resaltado de sintaxis."><i class="fas fa-file-code mr-2 text-accent-glow"></i>Notepad++<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Editor de código</span></a>
+            <a href="https://code.visualstudio.com/Download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="IDE gratuito de Microsoft. Excelente para desarrollo web y más."><i class="fas fa-code mr-2 text-secondary"></i>VS Code<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">IDE de desarrollo</span></a>
+          </div>
+        </section>
+
+        <!-- SISTEMAS SECTION -->
+        <section id="sistemas" class="mb-16">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="h-1 w-12 bg-gradient-to-r from-tertiary to-accent rounded"></div>
+            <h2 class="text-3xl font-bold text-white">💾 Sistemas Operativos</h2>
+          </div>
+          <p class="text-slate-400 mb-6">Sistemas operativos para diferentes necesidades y preferencias.</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            <a href="https://www.microsoft.com/windows/windows-11" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Último sistema operativo de Microsoft. Interfaz moderna y rendimiento optimizado."><i class="fab fa-windows mr-2 text-cyan-400"></i>Windows 11<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">SO de Microsoft</span></a>
+            <a href="https://ubuntu.com/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Distribución Linux popular y fácil de usar. Ideal para principiantes."><i class="fab fa-ubuntu mr-2 text-orange-500"></i>Ubuntu<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Linux para todos</span></a>
+            <a href="https://manjaro.org/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Distribución Linux user-friendly basada en Arch. Gran flexibilidad."><i class="fas fa-linux mr-2 text-green-400"></i>Manjaro<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Linux accesible</span></a>
+            <a href="https://fedoraproject.org/workstation/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Distribución Linux patrocinada por Red Hat. Innovadora y estable."><i class="fas fa-linux mr-2 text-blue-400"></i>Fedora<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Linux moderno</span></a>
+            <a href="https://linuxmint.com/download.php" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Distribución Linux basada en Ubuntu. Muy intuitiva y completa."><i class="fas fa-leaf mr-2 text-green-400"></i>Linux Mint<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Linux fácil de usar</span></a>
+            <a href="https://www.debian.org/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Sistema operativo universal. Base de muchas distribuciones."><i class="fas fa-linux mr-2 text-red-400"></i>Debian<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Linux estable</span></a>
+            <a href="https://www.archlinux.org/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Distribución Linux ligera y personalizable. Rolling release."><i class="fas fa-linux mr-2 text-cyan-400"></i>Arch Linux<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Linux personalizable</span></a>
+            <a href="https://pop.system76.com/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Distribución Linux de System76. Optimizada para hardware moderno."><i class="fas fa-desktop mr-2 text-purple-400"></i>Pop!_OS<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Linux para creators</span></a>
+            <a href="https://www.freebsd.org/where/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Sistema operativo tipo Unix libre y de código abierto."><i class="fas fa-server mr-2 text-blue-400"></i>FreeBSD<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Sistema Unix</span></a>
+            <a href="https://www.kali.org/downloads/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Distribución Linux para seguridad y penetración. Herramientas de hacking ético."><i class="fas fa-terminal mr-2 text-purple-400"></i>Kali Linux<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Seguridad informática</span></a>
+            <a href="https://www.opensuse.org/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Distribución Linux estable y profesional de openSUSE."><i class="fas fa-linux mr-2 text-green-400"></i>openSUSE<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Linux profesional</span></a>
+            <a href="https://elementary.io/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Distribución Linux con diseño elegante y experiencia macOS."><i class="fas fa-star mr-2 text-teal-400"></i>Elementary OS<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Linux elegante</span></a>
+          </div>
+        </section>
+
+        <!-- EMULADORES SECTION -->
+        <section id="emuladores" class="mb-16">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="h-1 w-12 bg-gradient-to-r from-orange-500 to-red-500 rounded"></div>
+            <h2 class="text-3xl font-bold text-white">🕹️ Emuladores</h2>
+          </div>
+          <p class="text-slate-400 mb-6">Emuladores para revivir tus juegos clásicos de diferentes plataformas.</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            <a href="https://www.retroarch.com/?page=download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador multi-sistema todo en uno. NES, SNES, Genesis, PS1 y más."><i class="fas fa-gamepad mr-2 text-accent-glow"></i>RetroArch<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Multi-sistema</span></a>
+            <a href="https://dolphin-emu.org/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de GameCube y Wii. Excelente compatibilidad y rendimiento."><i class="fas fa-fish mr-2 text-cyan-400"></i>Dolphin<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">GameCube / Wii</span></a>
+            <a href="https://pcsx2.net/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de PlayStation 2. Alta compatibilidad y gráficos mejorados."><i class="fas fa-compact-disc mr-2 text-secondary"></i>PCSX2<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">PlayStation 2</span></a>
+            <a href="https://rpcs3.net/download" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de PlayStation 3. En constante desarrollo."><i class="fas fa-playstation mr-2 text-blue-400"></i>RPCS3<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">PlayStation 3</span></a>
+            <a href="https://citra-emu.org/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de Nintendo 3DS. Juegos en 3D sin necesidad de consola."><i class="fas fa-mobile-alt mr-2 text-green-400"></i>Citra<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Nintendo 3DS</span></a>
+            <a href="https://yuzu-emu.org/downloads/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de Nintendo Switch. Ahora discontinuado pero funcional."><i class="fas fa-gamepad mr-2 text-red-400"></i>Yuzu<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Nintendo Switch</span></a>
+            <a href="https://ryujinx.org/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de Nintendo Switch. Alternativa activa a Yuzu."><i class="fas fa-dragon mr-2 text-purple-400"></i>Ryujinx<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Nintendo Switch</span></a>
+            <a href="https://cemu.info/releases.html" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de Wii U. Excelente para juegos de Nintendo."><i class="fas fa-gamepad mr-2 text-cyan-400"></i>Cemu<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Wii U</span></a>
+            <a href="https://www.ppsspp.org/download.html" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de PSP. Ligero y funciona en casi cualquier dispositivo."><i class="fas fa-mobile mr-2 text-orange-400"></i>PPSSPP<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">PlayStation Portable</span></a>
+            <a href="https://www.duckstation.org/download/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de PlayStation 1. Simple y efectivo."><i class="fas fa-play-circle mr-2 text-yellow-400"></i>DuckStation<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">PlayStation 1</span></a>
+            <a href="https://nestopia.sourceforge.io/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de NES. Precisión y compatibilidad excelentes."><i class="fas fa-gamepad mr-2 text-red-400"></i>Nestopia<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Nintendo NES</span></a>
+            <a href="https://snes9x.com/downloads/" target="_blank" class="card-hover group block gradient-border rounded-2xl bg-dark-card hover:bg-dark-hover px-5 py-4 text-center text-white font-semibold transition-all" title="Emulador de Super Nintendo. Clásico de los emuladores."><i class="fas fa-star mr-2 text-yellow-400"></i>Snes9x<span class="block text-xs text-slate-500 mt-1 group-hover:text-slate-400">Super Nintendo</span></a>
+          </div>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="border-t border-white/5 bg-dark-card py-12 mt-16">
+        <div class="mx-auto max-w-7xl px-5">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div>
+              <h3 class="text-lg font-bold text-white mb-4">🎮 <span class="gradient-text">RovStudios</span></h3>
+              <p class="text-slate-400">Tu centro de descargas confiable para juegos, programas y herramientas. Todo organizado y fácil de encontrar.</p>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white mb-4">📂 Enlaces Rápidos</h3>
+              <ul class="space-y-2 text-slate-400">
+                <li><a href="index.html" class="hover:text-accent-glow transition-all">Inicio</a></li>
+                <li><a href="servidores.html" class="hover:text-accent-glow transition-all">Servidores</a></li>
+                <li><a href="guias.html" class="hover:text-accent-glow transition-all">Guías</a></li>
+                <li><a href="contacto.html" class="hover:text-accent-glow transition-all">Contacto</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white mb-4">🤝 Síguenos</h3>
+              <div class="flex gap-4">
+                <a href="https://youtube.com" target="_blank" class="text-slate-400 hover:text-red-400 transition-all text-xl"><i class="fab fa-youtube"></i></a>
+                <a href="https://discord.com" target="_blank" class="text-slate-400 hover:text-indigo-400 transition-all text-xl"><i class="fab fa-discord"></i></a>
+                <a href="https://twitter.com" target="_blank" class="text-slate-400 hover:text-blue-400 transition-all text-xl"><i class="fab fa-twitter"></i></a>
+                <a href="https://github.com" target="_blank" class="text-slate-400 hover:text-gray-300 transition-all text-xl"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="border-t border-white/5 pt-8 text-center text-slate-400">
+            <p>&copy; 2026 RovStudios™. Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

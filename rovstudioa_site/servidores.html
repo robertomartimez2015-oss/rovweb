@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RovStudios - Servidores Minecraft</title>
+    <link rel="icon" type="image/png" href="icono.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-6ZztF1z4dWI1hkoGvI2FRX3P2TGf4R71YOLb6N1tEIXvfV8sEd+zS2xkbzMxw4fMmnvc1egY6uOlUbp/PuMflA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Outfit', 'sans-serif'],
+            },
+            colors: {
+              dark: '#0a0a0f',
+              'dark-card': '#12121a',
+              'dark-hover': '#1a1a25',
+              accent: '#6366f1',
+              'accent-glow': '#818cf8',
+              secondary: '#ec4899',
+              tertiary: '#14b8a6',
+            },
+            animation: {
+              'glow-pulse': 'glow-pulse 2s ease-in-out infinite',
+            },
+            keyframes: {
+              'glow-pulse': {
+                '0%, 100%': { boxShadow: '0 0 20px rgba(99, 102, 241, 0.3)' },
+                '50%': { boxShadow: '0 0 40px rgba(99, 102, 241, 0.6)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { font-family: 'Outfit', sans-serif; background: #0a0a0f; }
+      .gradient-text { background: linear-gradient(135deg, #6366f1, #ec4899, #14b8a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+      .gradient-border { position: relative; background: #12121a; border-radius: 1.5rem; }
+      .gradient-border::before { content: ''; position: absolute; inset: 0; padding: 2px; border-radius: 1.5rem; background: linear-gradient(135deg, #6366f1, #ec4899, #14b8a6); -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+      .card-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+      .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2); }
+      .glass { background: rgba(18, 18, 26, 0.8); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.05); }
+    </style>
+  </head>
+  <body class="bg-dark text-slate-100 antialiased min-h-screen">
+    <div class="min-h-screen" style="background: radial-gradient(ellipse at top, rgba(99, 102, 241, 0.15) 0%, transparent 50%), radial-gradient(ellipse at bottom right, rgba(236, 72, 153, 0.1) 0%, transparent 50%), #0a0a0f;">
+      <header class="glass sticky top-0 z-50 border-b border-white/5">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+          <a href="index.html" class="group flex items-center gap-3 text-xl font-bold">
+            <img src="icono.png" alt="RovStudios Logo" class="h-12 w-12 rounded-2xl shadow-lg shadow-accent/30 group-hover:animate-glow transition-all" />
+            <span class="gradient-text">RovStudios</span>
+          </a>
+          <nav class="hidden items-center gap-6 md:flex">
+            <a href="index.html" class="text-slate-400 hover:text-accent-glow transition-all">🏠 Inicio</a>
+            <a href="descargas.html" class="text-slate-400 hover:text-accent-glow transition-all">📥 Descargas</a>
+            <a href="servidores.html" class="text-accent-glow font-semibold border-b-2 border-accent">🖥️ Servidores</a>
+            <a href="guias.html" class="text-slate-400 hover:text-accent-glow transition-all">📚 Guías</a>
+            <a href="contacto.html" class="text-slate-400 hover:text-accent-glow transition-all">💬 Contacto</a>
+          </nav>
+          <div class="flex items-center gap-3">
+            <a href="https://youtube.com/c/ejemplo" target="_blank" class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200 hover:border-red-500 hover:text-red-400 transition-all">
+              <i class="fab fa-youtube mr-2"></i> YouTube
+            </a>
+            <a href="https://tiktok.com/@ejemplo" target="_blank" class="rounded-full border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200 hover:border-fuchsia-500 hover:text-fuchsia-400 transition-all">
+              <i class="fab fa-tiktok mr-2"></i> TikTok
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main class="mx-auto max-w-7xl px-5 py-10">
+        <div class="grid gap-6 xl:grid-cols-[1.7fr_0.95fr]">
+          <section class="space-y-6">
+            <div class="gradient-border rounded-[2rem] p-10 shadow-2xl">
+              <span class="inline-flex rounded-full bg-accent/20 border border-accent/30 px-4 py-2 text-sm uppercase tracking-[0.25em] text-accent-glow">🖥️ Servidor Minecraft</span>
+              <h1 class="mt-6 text-5xl font-semibold text-white sm:text-6xl">Solo Minecraft: servidores <span class="gradient-text">rápidos, seguros</span> y sin distracciones.</h1>
+              <p class="mt-5 max-w-2xl text-slate-400">Conéctate a modos survival, mini-juegos y creative en entornos controlados, con IPs directas y estado en tiempo real.</p>
+            </div>
+
+            <div class="grid gap-6 lg:grid-cols-3">
+              <article class="card-hover gradient-border rounded-[2rem] p-8">
+                <div class="flex items-center gap-4">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-accent to-secondary text-white shadow-lg shadow-accent/30">
+                    <i class="fas fa-dragon text-xl"></i>
+                  </span>
+                  <div>
+                    <h2 class="text-2xl font-semibold text-white">play.rovstudios.net</h2>
+                    <p class="text-sm uppercase tracking-[0.25em] text-accent-glow">Survival / SMP</p>
+                  </div>
+                </div>
+                <div class="mt-6 space-y-3 text-slate-400">
+                  <p><strong class="text-white">Estado:</strong> <span class="text-green-400">● Online</span></p>
+                  <p><strong class="text-white">Jugadores:</strong> 88/120</p>
+                  <p><strong class="text-white">Versión:</strong> 1.20</p>
+                </div>
+                <a href="#" class="mt-6 inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-accent to-secondary px-5 py-3 text-sm font-semibold text-white hover:opacity-90 transition-all shadow-lg shadow-accent/30">
+                  <i class="fas fa-sign-in-alt"></i> Conectar ahora
+                </a>
+              </article>
+
+              <article class="card-hover gradient-border rounded-[2rem] p-8">
+                <div class="flex items-center gap-4">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-secondary to-accent text-white shadow-lg shadow-secondary/30">
+                    <i class="fas fa-bomb text-xl"></i>
+                  </span>
+                  <div>
+                    <h2 class="text-2xl font-semibold text-white">bedwars.rovstudios.net</h2>
+                    <p class="text-sm uppercase tracking-[0.25em] text-secondary">BedWars / PvP</p>
+                  </div>
+                </div>
+                <div class="mt-6 space-y-3 text-slate-400">
+                  <p><strong class="text-white">Estado:</strong> <span class="text-green-400">● Online</span></p>
+                  <p><strong class="text-white">Jugadores:</strong> 72/100</p>
+                  <p><strong class="text-white">Versión:</strong> 1.20</p>
+                </div>
+                <a href="#" class="mt-6 inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-secondary to-accent px-5 py-3 text-sm font-semibold text-white hover:opacity-90 transition-all shadow-lg shadow-secondary/30">
+                  <i class="fas fa-sign-in-alt"></i> Jugar bedwars
+                </a>
+              </article>
+
+              <article class="card-hover gradient-border rounded-[2rem] p-8">
+                <div class="flex items-center gap-4">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-tertiary to-accent text-white shadow-lg shadow-tertiary/30">
+                    <i class="fas fa-cube text-xl"></i>
+                  </span>
+                  <div>
+                    <h2 class="text-2xl font-semibold text-white">creative.rovstudios.net</h2>
+                    <p class="text-sm uppercase tracking-[0.25em] text-tertiary">Creative / Construcción</p>
+                  </div>
+                </div>
+                <div class="mt-6 space-y-3 text-slate-400">
+                  <p><strong class="text-white">Estado:</strong> <span class="text-green-400">● Online</span></p>
+                  <p><strong class="text-white">Jugadores:</strong> 54/80</p>
+                  <p><strong class="text-white">Versión:</strong> 1.20</p>
+                </div>
+                <a href="#" class="mt-6 inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-tertiary to-accent px-5 py-3 text-sm font-semibold text-white hover:opacity-90 transition-all shadow-lg shadow-tertiary/30">
+                  <i class="fas fa-sign-in-alt"></i> Ingresar creative
+                </a>
+              </article>
+            </div>
+
+            <div class="gradient-border rounded-[2rem] p-8">
+              <div class="grid gap-6 lg:grid-cols-3">
+                <div class="rounded-3xl bg-dark-hover p-6 border border-white/5">
+                  <p class="text-sm uppercase tracking-[0.25em] text-slate-400">Conexión</p>
+                  <h3 class="mt-4 text-2xl font-semibold text-white">Fácil de unir</h3>
+                  <p class="mt-3 text-slate-400">Escribe la IP en Minecraft Java y disfruta sin pasos extra.</p>
+                </div>
+                <div class="rounded-3xl bg-dark-hover p-6 border border-white/5">
+                  <p class="text-sm uppercase tracking-[0.25em] text-slate-400">Compatibilidad</p>
+                  <h3 class="mt-4 text-2xl font-semibold text-white">1.20+ recomendado</h3>
+                  <p class="mt-3 text-slate-400">Soporta Minecraft Java moderno con modo vanilla y plugins ligeros.</p>
+                </div>
+                <div class="rounded-3xl bg-dark-hover p-6 border border-white/5">
+                  <p class="text-sm uppercase tracking-[0.25em] text-slate-400">Soporte</p>
+                  <h3 class="mt-4 text-2xl font-semibold text-white">24/7</h3>
+                  <p class="mt-3 text-slate-400">Monitoreo constante y ayuda rápida para fallos de conexión.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <aside class="space-y-6">
+            <div class="gradient-border rounded-[2rem] p-6">
+              <p class="text-sm uppercase tracking-[0.25em] text-slate-400">Servidor recomendado</p>
+              <h3 class="mt-4 text-2xl font-semibold text-white">Minecraft survival premium</h3>
+              <p class="mt-3 text-slate-400">Únete a aventuras seguras con plugins balanceados y construcción compartida.</p>
+              <a href="#" class="mt-6 inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-500 px-5 py-3 text-sm font-semibold text-white hover:opacity-90 transition-all shadow-lg shadow-cyan-500/30">
+                <i class="fas fa-flag"></i> Ver detalles
+              </a>
+            </div>
+
+            <div class="gradient-border rounded-[2rem] p-6">
+              <p class="text-sm uppercase tracking-[0.25em] text-slate-400">Conectividad</p>
+              <div class="mt-5 space-y-3 text-slate-400">
+                <p>Activa Java 1.20.2 y usa conexión directa.</p>
+                <p>Mantén tu Minecraft actualizado para evitar incompatibilidades.</p>
+                <p>Usa <code class="text-accent-glow">play.rovstudios.net</code>, <code class="text-secondary">bedwars.rovstudios.net</code> o <code class="text-tertiary">creative.rovstudios.net</code>.</p>
+              </div>
+            </div>
+
+            <div class="gradient-border rounded-[2rem] p-6">
+              <p class="text-sm uppercase tracking-[0.25em] text-slate-400">Atajos</p>
+              <ul class="mt-5 space-y-3 text-slate-400">
+                <li class="rounded-3xl bg-dark-hover border border-white/5 px-4 py-3">Guarda tu IP favorita</li>
+                <li class="rounded-3xl bg-dark-hover border border-white/5 px-4 py-3">Reinicia Minecraft si hay lag</li>
+                <li class="rounded-3xl bg-dark-hover border border-white/5 px-4 py-3">Revisa plugins en la web</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Nueva sección de Estadísticas -->
+        <section class="mt-16 space-y-8">
+          <div class="text-center">
+            <h2 class="text-4xl font-semibold text-white">Estadísticas de <span class="gradient-text">Servidores</span></h2>
+            <p class="mt-4 text-slate-400">Datos en tiempo real de nuestros servidores Minecraft.</p>
+          </div>
+          <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            <div class="gradient-border rounded-[2rem] p-6 text-center">
+              <div class="text-4xl font-bold gradient-text">214</div>
+              <p class="mt-2 text-slate-400">Jugadores totales</p>
+            </div>
+            <div class="gradient-border rounded-[2rem] p-6 text-center">
+              <div class="text-4xl font-bold text-green-400">99.9%</div>
+              <p class="mt-2 text-slate-400">Tiempo online</p>
+            </div>
+            <div class="gradient-border rounded-[2rem] p-6 text-center">
+              <div class="text-4xl font-bold text-secondary">3</div>
+              <p class="mt-2 text-slate-400">Servidores activos</p>
+            </div>
+            <div class="gradient-border rounded-[2rem] p-6 text-center">
+              <div class="text-4xl font-bold text-tertiary">1.20</div>
+              <p class="mt-2 text-slate-400">Versión soportada</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="border-t border-white/5 bg-dark-card py-12 mt-16">
+        <div class="mx-auto max-w-7xl px-5">
+          <div class="grid gap-8 md:grid-cols-4">
+            <div>
+              <h4 class="text-lg font-semibold text-white"><span class="gradient-text">RovStudios</span></h4>
+              <p class="mt-2 text-slate-400">Tu fuente confiable para gaming, descargas y servidores.</p>
+            </div>
+            <div>
+              <h5 class="text-sm font-semibold text-white">Enlaces</h5>
+              <ul class="mt-2 space-y-2 text-slate-400">
+                <li><a href="index.html" class="hover:text-accent-glow transition-all">Inicio</a></li>
+                <li><a href="descargas.html" class="hover:text-accent-glow transition-all">Descargas</a></li>
+                <li><a href="servidores.html" class="hover:text-accent-glow transition-all">Servidores</a></li>
+                <li><a href="guias.html" class="hover:text-accent-glow transition-all">Guías</a></li>
+                <li><a href="contacto.html" class="hover:text-accent-glow transition-all">Contacto</a></li>
+              </ul>
+            </div>
+            <div>
+              <h5 class="text-sm font-semibold text-white">Comunidad</h5>
+              <ul class="mt-2 space-y-2 text-slate-400">
+                <li><a href="https://youtube.com/c/ejemplo" target="_blank" class="hover:text-red-400 transition-all">YouTube</a></li>
+                <li><a href="https://tiktok.com/@ejemplo" target="_blank" class="hover:text-fuchsia-400 transition-all">TikTok</a></li>
+                <li><a href="https://paypal.com/donate?hosted_button_id=ejemplo" target="_blank" class="hover:text-green-400 transition-all">Donaciones</a></li>
+              </ul>
+            </div>
+            <div>
+              <h5 class="text-sm font-semibold text-white">Legal</h5>
+              <ul class="mt-2 space-y-2 text-slate-400">
+                <li><a href="#" class="hover:text-accent-glow transition-all">Política de privacidad</a></li>
+                <li><a href="#" class="hover:text-accent-glow transition-all">Términos de servicio</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-8 border-t border-white/5 pt-4 text-center text-slate-400">
+            <p>&copy; 2026 RovStudios. Todos los derechos reservados.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

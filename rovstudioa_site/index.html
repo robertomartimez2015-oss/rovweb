@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RovStudios - Inicio</title>
+    <link rel="icon" type="image/png" href="icono.png" />
+    <!-- Cloudflare CDN - Optimizado para velocidad y seguridad -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-6ZztF1z4dWI1hkoGvI2FRX3P2TGf4R71YOLb6N1tEIXvfV8sEd+zS2xkbzMxw4fMmnvc1egY6uOlUbp/PuMflA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'outfit': ['Outfit', 'sans-serif'],
+            },
+            colors: {
+              'dark': '#0a0a0f',
+              'dark-card': '#12121a',
+              'dark-hover': '#1a1a25',
+              'accent': '#6366f1',
+              'accent-glow': '#818cf8',
+              'secondary': '#ec4899',
+              'tertiary': '#14b8a6',
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'glow': 'glow 2s ease-in-out infinite alternate',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              },
+              glow: {
+                '0%': { boxShadow: '0 0 20px rgba(99, 102, 241, 0.3)' },
+                '100%': { boxShadow: '0 0 40px rgba(99, 102, 241, 0.6)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { font-family: 'Outfit', sans-serif; }
+      .glass {
+        background: rgba(18, 18, 26, 0.7);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .gradient-text {
+        background: linear-gradient(135deg, #6366f1, #ec4899, #14b8a6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .gradient-border {
+        position: relative;
+        background: linear-gradient(#12121a, #12121a) padding-box,
+                    linear-gradient(135deg, #6366f1, #ec4899, #14b8a6) border-box;
+        border: 2px solid transparent;
+      }
+      .card-hover {
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+      .card-hover:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 25px 50px -12px rgba(99, 102, 241, 0.25);
+      }
+      .bg-pattern {
+        background-image: 
+          radial-gradient(circle at 20% 80%, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
+          radial-gradient(circle at 80% 20%, rgba(236, 72, 153, 0.15) 0%, transparent 50%),
+          radial-gradient(circle at 40% 40%, rgba(20, 184, 166, 0.1) 0%, transparent 40%);
+      }
+      /* Legacy browser fallback styles */
+      @supports not (backdrop-filter: blur(20px)) {
+        .glass { background-color: #12121a; }
+      }
+      @supports not (background-clip: text) {
+        .gradient-text { color: #818cf8; }
+      }      /* Fallback para navegadores sin soporte a gradientes en border */
+      @supports not (background: linear-gradient(#12121a, #12121a) padding-box) {
+        .gradient-border { border: 2px solid #6366f1; }
+      }
+      /* Fallback para transform */
+      .card-hover {
+        -webkit-transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        -moz-transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        -o-transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+      /* Fallback para transform: scale y translate */
+      .card-hover:hover {
+        -webkit-transform: translateY(-8px) scale(1.02);
+        -moz-transform: translateY(-8px) scale(1.02);
+        -ms-transform: translateY(-8px) scale(1.02);
+        -o-transform: translateY(-8px) scale(1.02);
+        transform: translateY(-8px) scale(1.02);
+      }
+      /* Fallback para flexbox legacy */
+      .flex { display: -webkit-box; display: -ms-flexbox; display: flex; }
+      .items-center { -webkit-box-align: center; -ms-flex-align: center; align-items: center; }
+      .justify-between { -webkit-box-pack: justify; -ms-flex-pack: justify; justify-content: space-between; }
+      .gap-2 { gap: 0.5rem; }
+      .gap-3 { gap: 0.75rem; }
+      .gap-4 { gap: 1rem; }
+      .gap-6 { gap: 1.5rem; }
+      .grid { display: -ms-grid; display: grid; }
+      /* Fallback para border-radius legacy */
+      .rounded-xl, .rounded-2xl, .rounded-\[2rem\] {
+        -webkit-border-radius: 0.75rem;
+        -moz-border-radius: 0.75rem;
+        border-radius: 0.75rem;
+      }    </style>
+  </head>
+  <body class="bg-dark text-white antialiased min-h-screen bg-pattern">
+    <div class="min-h-screen">
+      <!-- Animated Header -->
+      <header class="glass sticky top-0 z-50 border-b border-white/5">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+          <a href="index.html" class="group flex items-center gap-3 text-xl font-bold">
+            <img src="icono.png" alt="RovStudios Logo" class="h-12 w-12 rounded-2xl shadow-lg shadow-accent/30 group-hover:animate-glow transition-all" />
+            <span class="gradient-text">RovStudios</span>
+          </a>
+          <nav class="hidden items-center gap-2 md:flex">
+            <a href="index.html" class="rounded-xl bg-accent/20 px-4 py-2 text-accent-glow font-semibold border border-accent/30">🏠 Inicio</a>
+            <a href="descargas.html" class="rounded-xl px-4 py-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all">📥 Descargas</a>
+            <a href="servidores.html" class="rounded-xl px-4 py-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all">🖥️ Servidores</a>
+            <a href="guias.html" class="rounded-xl px-4 py-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all">📚 Guías</a>
+            <a href="contacto.html" class="rounded-xl px-4 py-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all">💬 Contacto</a>
+          </nav>
+          <div class="flex items-center gap-3">
+            <a href="https://youtube.com" target="_blank" class="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300 hover:border-red-500 hover:text-red-400 hover:bg-red-500/10 transition-all">
+              <i class="fab fa-youtube mr-2"></i>YouTube
+            </a>
+            <a href="https://discord.com" target="_blank" class="rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300 hover:border-indigo-500 hover:text-indigo-400 hover:bg-indigo-500/10 transition-all">
+              <i class="fab fa-discord mr-2"></i>Discord
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main class="mx-auto max-w-7xl px-5 py-10">
+        <div class="grid gap-6 xl:grid-cols-[1.75fr_0.95fr]">
+          <section class="space-y-6">
+            <!-- Hero Section -->
+            <div class="gradient-border rounded-[2rem] bg-dark-card p-10 shadow-2xl">
+              <div class="grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+                <div>
+                  <span class="inline-flex rounded-full bg-accent/20 border border-accent/30 px-4 py-2 text-sm uppercase tracking-[0.25em] text-accent-glow">
+                    <i class="fas fa-rocket mr-2"></i>Plataforma de Descargas y Optimización
+                  </span>
+                  <h1 class="mt-6 text-5xl font-semibold tracking-tight text-white sm:text-6xl">
+                    🎮 <span class="gradient-text">RovStudios</span> - Optimiza tu PC
+                  </h1>
+                  <p class="mt-5 max-w-2xl text-slate-400">RovStudios es una plataforma integral de descargas seguras y optimización de sistemas. Aquí encontrarás juegos populares, herramientas esenciales, sistemas operativos, emuladores retro y guías especializadas para maximizar el rendimiento de tu PC. Todo optimizado con Cloudflare para mayor velocidad y seguridad.</p>
+                  <div class="mt-8 flex flex-wrap gap-3">
+                    <a href="descargas.html" class="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-accent to-secondary hover:from-accent/80 hover:to-secondary/80 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-accent/30 transition-all hover:scale-105">
+                      <i class="fas fa-download"></i> Descargar Ahora
+                    </a>
+                    <a href="guias.html" class="inline-flex items-center gap-2 rounded-2xl border border-accent/50 hover:bg-accent/10 px-6 py-3 text-sm font-semibold text-accent-glow transition-all">
+                      <i class="fas fa-book"></i> Ver Guías
+                    </a>
+                  </div>
+                </div>
+                <!-- Stats Card -->
+                <div class="gradient-border rounded-[2rem] bg-dark-hover p-8 text-center">
+                  <p class="text-sm uppercase tracking-[0.25em] text-accent-glow">Estadísticas</p>
+                  <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                    <div class="rounded-3xl bg-dark-card p-5 border border-white/5 hover:border-accent/30 transition-all">
+                      <p class="text-4xl font-bold gradient-text">+120</p>
+                      <p class="mt-2 text-sm text-slate-400">Recursos</p>
+                    </div>
+                    <div class="rounded-3xl bg-dark-card p-5 border border-white/5 hover:border-secondary/30 transition-all">
+                      <p class="text-4xl font-bold text-secondary">3</p>
+                      <p class="mt-2 text-sm text-slate-400">Servidores Minecraft</p>
+                    </div>
+                    <div class="rounded-3xl bg-dark-card p-5 border border-white/5 hover:border-tertiary/30 transition-all">
+                      <p class="text-4xl font-bold text-tertiary">50+</p>
+                      <p class="mt-2 text-sm text-slate-400">Guías útiles</p>
+                    </div>
+                    <div class="rounded-3xl bg-dark-card p-5 border border-white/5 hover:border-accent/30 transition-all">
+                      <p class="text-4xl font-bold text-accent-glow">24/7</p>
+                      <p class="mt-2 text-sm text-slate-400">Soporte</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature Cards -->
+            <div class="grid gap-6 lg:grid-cols-3">
+              <article class="card-hover gradient-border rounded-[2rem] bg-dark-card p-7">
+                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-accent to-secondary text-white">
+                  <i class="fas fa-download text-xl"></i>
+                </div>
+                <h3 class="mt-6 text-2xl font-semibold text-white">📥 Descargas Rápidas</h3>
+                <p class="mt-4 text-slate-400">Enlaces directos a fuentes oficiales. Sin adware, sin malware, solo lo que necesitas.</p>
+              </article>
+              <article class="card-hover gradient-border rounded-[2rem] bg-dark-card p-7">
+                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-secondary to-tertiary text-white">
+                  <i class="fas fa-wrench text-xl"></i>
+                </div>
+                <h3 class="mt-6 text-2xl font-semibold text-white">⚙️ Herramientas Esenciales</h3>
+                <p class="mt-4 text-slate-400">Discord, OBS, Steam, drivers y utilidades para optimizar tu setup gaming.</p>
+              </article>
+              <article class="card-hover gradient-border rounded-[2rem] bg-dark-card p-7">
+                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-tertiary to-accent text-white">
+                  <i class="fas fa-book text-xl"></i>
+                </div>
+                <h3 class="mt-6 text-2xl font-semibold text-white">📚 Guías de Optimización</h3>
+                <p class="mt-4 text-slate-400">Aprende a maximizar FPS, instalar mods y sacar el máximo provecho de tu PC.</p>
+              </article>
+            </div>
+
+            <div class="grid gap-6 lg:grid-cols-2">
+              <article class="card-hover gradient-border rounded-[2rem] bg-dark-card p-8">
+                <div class="flex items-center gap-4">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-accent to-secondary text-white">
+                    <i class="fas fa-book text-xl"></i>
+                  </span>
+                  <div>
+                    <h3 class="text-2xl font-semibold text-white">📚 Guías Premium</h3>
+                    <p class="text-slate-400">Consejos y tutoriales para mejorar FPS, instalar mods y optimizar tu PC.</p>
+                  </div>
+                </div>
+                <div class="mt-6">
+                  <a href="guias.html" class="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-accent to-secondary px-5 py-3 text-sm font-semibold text-white hover:shadow-lg hover:shadow-accent/30 transition-all hover:scale-105">
+                    <i class="fas fa-angle-right"></i> Ver guías
+                  </a>
+                </div>
+              </article>
+              <article class="card-hover gradient-border rounded-[2rem] bg-dark-card p-8">
+                <div class="flex items-center gap-4">
+                  <span class="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-secondary to-tertiary text-white">
+                    <i class="fas fa-headset text-xl"></i>
+                  </span>
+                  <div>
+                    <h3 class="text-2xl font-semibold text-white">💬 Soporte Directo</h3>
+                    <p class="text-slate-400">Contacta con el equipo, recibe ayuda rápida y encuentra soluciones de optimización.</p>
+                  </div>
+                </div>
+                <div class="mt-6">
+                  <a href="contacto.html" class="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-secondary to-tertiary px-5 py-3 text-sm font-semibold text-white hover:shadow-lg hover:shadow-secondary/30 transition-all hover:scale-105">
+                    <i class="fas fa-envelope"></i> Contactar ahora
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Categories Section -->
+            <div class="gradient-border rounded-[2rem] bg-dark-card p-8 shadow-2xl">
+              <div class="text-center">
+                <p class="text-sm uppercase tracking-[0.25em] text-slate-400">📂 <span class="gradient-text">Categorías Principales</span></p>
+                <h2 class="mt-3 text-3xl font-semibold text-white">Explora nuestras colecciones</h2>
+              </div>
+              <div class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+                <a href="descargas.html#juegos" class="card-hover group rounded-2xl border border-accent/30 bg-dark-hover p-6 text-center">
+                  <p class="text-4xl mb-2">🎮</p>
+                  <p class="text-lg font-semibold text-accent-glow">Juegos</p>
+                  <p class="mt-2 text-sm text-slate-400">12 títulos populares</p>
+                </a>
+                <a href="descargas.html#programas" class="card-hover group rounded-2xl border border-secondary/30 bg-dark-hover p-6 text-center">
+                  <p class="text-4xl mb-2">⚙️</p>
+                  <p class="text-lg font-semibold text-secondary">Programas</p>
+                  <p class="mt-2 text-sm text-slate-400">Herramientas esenciales</p>
+                </a>
+                <a href="descargas.html#sistemas" class="card-hover group rounded-2xl border border-tertiary/30 bg-dark-hover p-6 text-center">
+                  <p class="text-4xl mb-2">💾</p>
+                  <p class="text-lg font-semibold text-tertiary">Sistemas</p>
+                  <p class="mt-2 text-sm text-slate-400">12 OS diferentes</p>
+                </a>
+                <a href="descargas.html#emuladores" class="card-hover group rounded-2xl border border-orange-500/30 bg-dark-hover p-6 text-center">
+                  <p class="text-4xl mb-2">🕹️</p>
+                  <p class="text-lg font-semibold text-orange-400">Emuladores</p>
+                  <p class="mt-2 text-sm text-slate-400">Clásicos retro</p>
+                </a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Sidebar -->
+          <aside class="space-y-6">
+            <div class="gradient-border rounded-[2rem] bg-dark-card p-6">
+              <p class="text-sm uppercase tracking-[0.25em] text-slate-400">📊 <span class="gradient-text">Estadísticas</span></p>
+              <div class="mt-6 space-y-4">
+                <div class="rounded-3xl bg-dark-hover p-5 border border-white/5 border-l-4 border-l-accent">
+                  <div class="flex items-center justify-between">
+                    <p class="text-sm text-slate-300">🏆 Más descargados</p>
+                    <span class="rounded-full bg-accent/20 px-3 py-1 text-xs text-accent-glow font-bold">Top</span>
+                  </div>
+                  <p class="mt-3 text-white font-semibold">Minecraft, Valorant, Windows</p>
+                </div>
+                <div class="rounded-3xl bg-dark-hover p-5 border border-white/5 border-l-4 border-l-tertiary">
+                  <div class="flex items-center justify-between">
+                    <p class="text-sm text-slate-300">✅ En línea ahora</p>
+                    <span class="rounded-full bg-tertiary/20 px-3 py-1 text-xs text-tertiary font-bold">Live</span>
+                  </div>
+                  <p class="mt-3 text-white font-semibold">Servidores estables 24/7</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="gradient-border rounded-[2rem] bg-dark-card p-6">
+              <p class="text-sm uppercase tracking-[0.25em] text-slate-400">⭐ <span class="gradient-text">Recomendado</span></p>
+              <h3 class="mt-4 text-2xl font-semibold text-white">📚 Guía Completa de Optimización</h3>
+              <p class="mt-3 text-slate-300">Aumenta tus FPS, reduce el lag y mejora el rendimiento de tu PC para juegos modernos.</p>
+              <a href="guias.html" class="mt-6 inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-accent to-secondary px-5 py-3 text-sm font-semibold text-white hover:shadow-lg hover:shadow-accent/30 transition-all">
+                <i class="fas fa-book"></i> Leer ahora
+              </a>
+            </div>
+
+            <div class="gradient-border rounded-[2rem] bg-dark-card p-6">
+              <p class="text-sm uppercase tracking-[0.25em] text-slate-400">🤝 <span class="gradient-text">Comunidad</span></p>
+              <div class="mt-5 flex flex-col gap-3">
+                <a href="https://youtube.com" target="_blank" class="rounded-2xl border border-white/10 bg-white/5 hover:border-red-500 hover:bg-red-500/10 px-4 py-3 text-sm text-slate-300 hover:text-red-400 transition-all">
+                  <i class="fab fa-youtube mr-2"></i> Canal YouTube
+                </a>
+                <a href="https://discord.com" target="_blank" class="rounded-2xl border border-white/10 bg-white/5 hover:border-indigo-500 hover:bg-indigo-500/10 px-4 py-3 text-sm text-slate-300 hover:text-indigo-400 transition-all">
+                  <i class="fab fa-discord mr-2"></i> Discord
+                </a>
+                <a href="https://paypal.com/donate" target="_blank" class="rounded-2xl border border-white/10 bg-white/5 hover:border-amber-500 hover:bg-amber-500/10 px-4 py-3 text-sm text-slate-300 hover:text-amber-400 transition-all">
+                  <i class="fas fa-heart mr-2"></i> Apoyar
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Sección de Novedades -->
+        <section class="mt-16 space-y-8">
+          <div class="text-center">
+            <h2 class="text-4xl font-semibold text-white">🆕 <span class="gradient-text">Últimas Novedades</span></h2>
+            <p class="mt-4 text-slate-400">Mantente al día con las actualizaciones y lanzamientos más recientes.</p>
+          </div>
+          <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <article class="card-hover gradient-border rounded-[2rem] bg-dark-card p-6">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-accent to-secondary text-white text-lg">
+                  🎮
+                </span>
+                <div>
+                  <p class="text-sm text-slate-400">Hoy</p>
+                  <h3 class="text-lg font-semibold text-white">Lanzamiento de la pagina</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-slate-300">Explora mundos con herramientas avanzadas y comunidad activa 24/7.</p>
+            </article>
+            <article class="card-hover gradient-border rounded-[2rem] bg-dark-card p-6">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-secondary to-tertiary text-white text-lg">
+                  ⬇️
+                </span>
+                <div>
+                  <p class="text-sm text-slate-400">Ayer</p>
+                  <h3 class="text-lg font-semibold text-white">Emuladores actualizados</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-slate-300">Versiones compatibles con últimos juegos retro y mejor rendimiento.</p>
+            </article>
+            <article class="card-hover gradient-border rounded-[2rem] bg-dark-card p-6">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-tertiary to-accent text-white text-lg">
+                  📈
+                </span>
+                <div>
+                  <p class="text-sm text-slate-400">Hace 2 días</p>
+                  <h3 class="text-lg font-semibold text-white">Guía FPS y optimización</h3>
+                </div>
+              </div>
+              <p class="mt-4 text-slate-300">Aprende a maximizar cuadros por segundo en cualquier juego moderno.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Tips Section -->
+        <section class="mt-16 space-y-8">
+          <div class="text-center">
+            <p class="text-sm uppercase tracking-[0.25em] text-slate-400">TIPS</p>
+            <h2 class="text-4xl font-semibold text-white">Consejos rápidos de <span class="gradient-text">optimización</span></h2>
+          </div>
+          <div class="grid gap-6 md:grid-cols-3">
+            <div class="card-hover gradient-border rounded-[2rem] bg-dark-card p-6">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-accent to-secondary text-white">
+                  <i class="fas fa-tachometer-alt"></i>
+                </span>
+                <div>
+                  <h3 class="text-xl font-semibold text-white">Aumenta FPS</h3>
+                  <p class="text-slate-400">Actualiza drivers y cierra procesos innecesarios para un rendimiento más estable.</p>
+                </div>
+              </div>
+            </div>
+            <div class="card-hover gradient-border rounded-[2rem] bg-dark-card p-6">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-secondary to-tertiary text-white">
+                  <i class="fas fa-memory"></i>
+                </span>
+                <div>
+                  <h3 class="text-xl font-semibold text-white">Optimiza RAM</h3>
+                  <p class="text-slate-400">Usa herramientas de limpieza y libera memoria antes de jugar para mayor fluidez.</p>
+                </div>
+              </div>
+            </div>
+            <div class="card-hover gradient-border rounded-[2rem] bg-dark-card p-6">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-tertiary to-accent text-white">
+                  <i class="fas fa-shield-alt"></i>
+                </span>
+                <div>
+                  <h3 class="text-xl font-semibold text-white">Seguridad</h3>
+                  <p class="text-slate-400">Descarga solo de fuentes oficiales y mantén tu PC protegida contra software no deseado.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+              </div>
+            </div>
+            <div class="rounded-[2rem] border border-slate-700 bg-slate-800 p-6 transition hover:-translate-y-1 hover:border-emerald-500">
+              <div class="flex items-center gap-3">
+                <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-500 text-slate-950">
+                  <i class="fas fa-shield-alt"></i>
+                </span>
+                <div>
+                  <h3 class="text-xl font-semibold text-white">Seguridad</h3>
+                  <p class="text-slate-400">Descarga solo de fuentes oficiales y mantén tu PC protegida contra software no deseado.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="border-t border-white/5 bg-dark-card py-12 shadow-inner mt-16">
+        <div class="mx-auto max-w-7xl px-5">
+          <div class="grid gap-8 md:grid-cols-4">
+            <div>
+              <h4 class="text-lg font-semibold text-white">🎮 <span class="gradient-text">RovStudios</span></h4>
+              <p class="mt-2 text-slate-400">Tu plataforma confiable para descargas seguras, optimización y gaming.</p>
+            </div>
+            <div>
+              <h5 class="text-sm font-semibold text-white">📂 Navegación</h5>
+              <ul class="mt-2 space-y-2 text-slate-400">
+                <li><a href="index.html" class="hover:text-accent-glow transition-all">🏠 Inicio</a></li>
+                <li><a href="descargas.html" class="hover:text-accent-glow transition-all">📥 Descargas</a></li>
+                <li><a href="servidores.html" class="hover:text-accent-glow transition-all">🖥️ Servidores</a></li>
+                <li><a href="guias.html" class="hover:text-accent-glow transition-all">📚 Guías</a></li>
+                <li><a href="contacto.html" class="hover:text-accent-glow transition-all">💬 Contacto</a></li>
+              </ul>
+            </div>
+            <div>
+              <h5 class="text-sm font-semibold text-white">🤝 Comunidad</h5>
+              <ul class="mt-2 space-y-2 text-slate-400">
+                <li><a href="https://youtube.com" target="_blank" class="hover:text-red-400 transition-all">📺 YouTube</a></li>
+                <li><a href="https://discord.com" target="_blank" class="hover:text-indigo-400 transition-all">💬 Discord</a></li>
+                <li><a href="https://paypal.com/donate" target="_blank" class="hover:text-amber-400 transition-all">💝 Apoyar</a></li>
+              </ul>
+            </div>
+            <div>
+              <h5 class="text-sm font-semibold text-white">⚖️ Legal</h5>
+              <ul class="mt-2 space-y-2 text-slate-400">
+                <li><a href="#" class="hover:text-accent-glow transition-all">Privacidad</a></li>
+                <li><a href="#" class="hover:text-accent-glow transition-all">Términos</a></li>
+                <li><a href="#" class="hover:text-accent-glow transition-all">Contacto</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-8 border-t border-white/5 pt-4 text-center text-slate-400">
+            <p>&copy; 2026 RovStudios™ | Optimización para Gaming</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
