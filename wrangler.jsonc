@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rovweb",
+  "compatibility_date": "2026-04-28",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "rovstudioa_site"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
